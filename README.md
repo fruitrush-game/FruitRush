@@ -9,7 +9,7 @@ Prof. Thiago Nicola Cajuela Garcia.
 - **Lucas Queiroz Balduino** (RA 839808)
 - **Joaquim Tavares de Matos Neto** (RA 839756)
 
-**Jogue no navegador:** LINK_DO_ITCH
+**Jogue no navegador:** https://lucasqueiroz2120.itch.io/fruit-rush
 
 ![Menu inicial](Docs/screenshots/01-menu.png)
 
@@ -44,7 +44,7 @@ No menu, os botões funcionam com o mouse ou com as setas + Enter.
 
 1. Clone o repositório:
    ```bash
-   git clone LINK_DO_GITHUB.git
+   git clone https://github.com/lucasqueiroz2120/FruitRush.git
    ```
 2. No Unity Hub, clique em **Add → Add project from disk** e selecione a pasta clonada.
 3. Abra o projeto com a versão 6000.5.8f1. Na primeira abertura a Unity recria a pasta `Library`, o que leva alguns minutos.
