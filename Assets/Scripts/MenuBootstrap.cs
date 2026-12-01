@@ -113,7 +113,10 @@ public sealed class MenuBootstrap : MonoBehaviour
         startButton = UiKit.CreateButton(mainPanel.transform, "Jogar", center, new Vector2(0f, 10f), new Vector2(320f, 60f), ShowPlay);
         UiKit.CreateButton(mainPanel.transform, "Como jogar", center, new Vector2(0f, -65f), new Vector2(320f, 60f), ShowHowTo);
         UiKit.CreateButton(mainPanel.transform, "Opções", center, new Vector2(0f, -140f), new Vector2(320f, 60f), ShowOptions);
+#if !UNITY_WEBGL
+        // No navegador (WebGL) não existe "fechar o jogo": Application.Quit não faz nada, então o botão Sair só aparece nas versões desktop.
         UiKit.CreateButton(mainPanel.transform, "Sair", center, new Vector2(0f, -215f), new Vector2(320f, 60f), Quit);
+#endif
 
         UiKit.CreateText(mainPanel.transform, "Lucas Queiroz e Joaquim Neto  |  Desenvolvimento de Games, UNAERP 2026", 18, Color.white, TextAnchor.LowerRight, new Vector2(1f, 0f), new Vector2(-370f, 22f), new Vector2(720f, 30f));
         soundLabel = UiKit.CreateText(mainPanel.transform, "", 18, Color.white, TextAnchor.LowerLeft, new Vector2(0f, 0f), new Vector2(150f, 22f), new Vector2(260f, 30f));
