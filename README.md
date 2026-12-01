@@ -9,7 +9,7 @@ Prof. Thiago Nicola Cajuela Garcia.
 - **Lucas Queiroz Balduino** (RA 839808)
 - **Joaquim Tavares de Matos Neto** (RA 839756)
 
-**Jogue no navegador:** https://lucasqueiroz2120.itch.io/fruit-rush
+**Jogue no navegador:** https://fruitrush-game.itch.io/fruit-rush
 
 ![Menu inicial](Docs/screenshots/01-menu.png)
 
